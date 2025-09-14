@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Book Tickets - MovieBook</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">MovieBook</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="booking.html">Book Tickets</a></li>
+                <li><a href="bookings.html">Your Bookings</a></li>
+                <li><a href="signup.html">Signup</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="container booking-form-container">
+        <h2>Book Your Tickets</h2>
+        <form class="booking-form">
+            <label for="movie">Select Movie:</label>
+            <select id="movie" name="movie" required>
+                <option value="" disabled selected>Select a movie</option>
+                <option value="movie1">Hamilton</option>
+                <option value="movie2">Fantastic Four</option>
+                <option value="movie3">ParaNorman</option>
+                <option value="movie4">Conjuring Last Rites</option>
+            </select>
+
+            <label for="date">Select Date:</label>
+            <input type="date" id="date" name="date" required />
+
+            <label for="time">Select Time:</label>
+            <select id="time" name="time" required>
+                <option value="" disabled selected>Select a time</option>
+                <option value="10am">10:00 AM</option>
+                <option value="1pm">1:00 PM</option>
+                <option value="4pm">4:00 PM</option>
+                <option value="7pm">7:00 PM</option>
+                <option value="10pm">10:00 PM</option>
+            </select>
+
+            <label for="seats">Select Number of Seats:</label>
+            <input type="number" id="seats" name="seats" min="1" max="10" required />
+
+            <button type="submit" class="btn">Book Now</button>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <p>© 2025 MovieBook. All rights reserved.</p>
+    </footer>
+</body>
+</html>
